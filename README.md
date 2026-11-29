@@ -184,6 +184,7 @@ Happy coding! 🎉
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/er-rajeshkumar/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/er-rajeshkumar/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/er-rajeshkumar/LeetCode/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
+| [2965-find-missing-and-repeated-values](https://github.com/er-rajeshkumar/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
 | ------- |
@@ -197,6 +198,7 @@ Happy coding! 🎉
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/er-rajeshkumar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/er-rajeshkumar/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/er-rajeshkumar/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2965-find-missing-and-repeated-values](https://github.com/er-rajeshkumar/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 | [3360-stone-removal-game](https://github.com/er-rajeshkumar/LeetCode/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
@@ -253,6 +255,7 @@ Happy coding! 🎉
 | [2215-find-the-difference-of-two-arrays](https://github.com/er-rajeshkumar/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2351-first-letter-to-appear-twice](https://github.com/er-rajeshkumar/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/er-rajeshkumar/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2965-find-missing-and-repeated-values](https://github.com/er-rajeshkumar/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
 |  |
 | ------- |
@@ -342,6 +345,7 @@ Happy coding! 🎉
 | [0054-spiral-matrix](https://github.com/rajeshkumar-niet/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/rajeshkumar-niet/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/er-rajeshkumar/LeetCode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2965-find-missing-and-repeated-values](https://github.com/er-rajeshkumar/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 ## Counting
 |  |
 | ------- |
