@@ -186,6 +186,7 @@ Happy coding! 🎉
 | [2271-rearrange-array-elements-by-sign](https://github.com/rajeshkumar-niet/LeetCode/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/er-rajeshkumar/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/er-rajeshkumar/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/er-rajeshkumar/LeetCode/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2574-left-and-right-sum-differences](https://github.com/er-rajeshkumar/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/er-rajeshkumar/LeetCode/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2965-find-missing-and-repeated-values](https://github.com/er-rajeshkumar/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
@@ -281,6 +282,7 @@ Happy coding! 🎉
 | [1552-magnetic-force-between-two-balls](https://github.com/er-rajeshkumar/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/er-rajeshkumar/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/er-rajeshkumar/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/er-rajeshkumar/LeetCode/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/er-rajeshkumar/LeetCode/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 ## Bit Manipulation
 |  |
@@ -314,6 +316,7 @@ Happy coding! 🎉
 | [1838-frequency-of-the-most-frequent-element](https://github.com/er-rajeshkumar/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/er-rajeshkumar/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/er-rajeshkumar/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/er-rajeshkumar/LeetCode/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/er-rajeshkumar/LeetCode/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 ## Divide and Conquer
 |  |
@@ -412,6 +415,7 @@ Happy coding! 🎉
 | [0605-can-place-flowers](https://github.com/er-rajeshkumar/LeetCode/tree/master/0605-can-place-flowers) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/er-rajeshkumar/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/er-rajeshkumar/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/er-rajeshkumar/LeetCode/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Stack
 |  |
 | ------- |
