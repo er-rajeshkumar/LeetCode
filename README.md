@@ -387,6 +387,7 @@ Happy coding! 🎉
 | ------- |
 | [0002-add-two-numbers](https://github.com/rajeshkumar-niet/LeetCode/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/er-rajeshkumar/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/0394-decode-string) |
 ## String
 |  |
 | ------- |
@@ -403,6 +404,7 @@ Happy coding! 🎉
 | [0387-first-unique-character-in-a-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/er-rajeshkumar/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/er-rajeshkumar/LeetCode/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/er-rajeshkumar/LeetCode/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/er-rajeshkumar/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/er-rajeshkumar/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -430,6 +432,7 @@ Happy coding! 🎉
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/er-rajeshkumar/LeetCode/tree/master/0020-valid-parentheses) |
+| [0394-decode-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/er-rajeshkumar/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/er-rajeshkumar/LeetCode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/er-rajeshkumar/LeetCode/tree/master/0739-daily-temperatures) |
