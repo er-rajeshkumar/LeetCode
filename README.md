@@ -560,6 +560,7 @@ Happy coding! 🎉
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0101-symmetric-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/er-rajeshkumar/LeetCode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Tree
@@ -567,6 +568,7 @@ Happy coding! 🎉
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/er-rajeshkumar/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0101-symmetric-tree) |
 | [0872-leaf-similar-trees](https://github.com/er-rajeshkumar/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -575,6 +577,7 @@ Happy coding! 🎉
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/er-rajeshkumar/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0101-symmetric-tree) |
 | [0872-leaf-similar-trees](https://github.com/er-rajeshkumar/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -583,6 +586,7 @@ Happy coding! 🎉
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/er-rajeshkumar/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0101-symmetric-tree) |
 | [0872-leaf-similar-trees](https://github.com/er-rajeshkumar/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
