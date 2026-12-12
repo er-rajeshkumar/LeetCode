@@ -420,6 +420,7 @@ Happy coding! 🎉
 | [0394-decode-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/er-rajeshkumar/LeetCode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/0567-permutation-in-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/er-rajeshkumar/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/er-rajeshkumar/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/er-rajeshkumar/LeetCode/tree/master/1657-determine-if-two-strings-are-close) |
@@ -453,6 +454,7 @@ Happy coding! 🎉
 | [0735-asteroid-collision](https://github.com/er-rajeshkumar/LeetCode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/er-rajeshkumar/LeetCode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/er-rajeshkumar/LeetCode/tree/master/0901-online-stock-span) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/er-rajeshkumar/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2390-removing-stars-from-a-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
