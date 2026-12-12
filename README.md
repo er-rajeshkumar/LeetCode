@@ -187,6 +187,7 @@ Happy coding! 🎉
 | [1991-find-the-middle-index-in-array](https://github.com/er-rajeshkumar/LeetCode/tree/master/1991-find-the-middle-index-in-array) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/er-rajeshkumar/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/er-rajeshkumar/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/er-rajeshkumar/LeetCode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/rajeshkumar-niet/LeetCode/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/er-rajeshkumar/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/er-rajeshkumar/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -268,6 +269,7 @@ Happy coding! 🎉
 | [1657-determine-if-two-strings-are-close](https://github.com/er-rajeshkumar/LeetCode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/er-rajeshkumar/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/er-rajeshkumar/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/er-rajeshkumar/LeetCode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2351-first-letter-to-appear-twice](https://github.com/er-rajeshkumar/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/er-rajeshkumar/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/er-rajeshkumar/LeetCode/tree/master/2965-find-missing-and-repeated-values) |
@@ -388,6 +390,7 @@ Happy coding! 🎉
 | [0383-ransom-note](https://github.com/er-rajeshkumar/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/er-rajeshkumar/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [1657-determine-if-two-strings-are-close](https://github.com/er-rajeshkumar/LeetCode/tree/master/1657-determine-if-two-strings-are-close) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/er-rajeshkumar/LeetCode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2351-first-letter-to-appear-twice](https://github.com/er-rajeshkumar/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 ## Linked List
 |  |
@@ -443,6 +446,7 @@ Happy coding! 🎉
 | [0605-can-place-flowers](https://github.com/er-rajeshkumar/LeetCode/tree/master/0605-can-place-flowers) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/er-rajeshkumar/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/er-rajeshkumar/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/er-rajeshkumar/LeetCode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/er-rajeshkumar/LeetCode/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Stack
 |  |
