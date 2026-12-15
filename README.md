@@ -598,6 +598,7 @@ Happy coding! 🎉
 | [0100-same-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/er-rajeshkumar/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/er-rajeshkumar/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -617,6 +618,7 @@ Happy coding! 🎉
 | [0100-same-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/er-rajeshkumar/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/er-rajeshkumar/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -637,4 +639,8 @@ Happy coding! 🎉
 | ------- |
 | [0070-climbing-stairs](https://github.com/er-rajeshkumar/LeetCode/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/er-rajeshkumar/LeetCode/tree/master/1137-n-th-tribonacci-number) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
