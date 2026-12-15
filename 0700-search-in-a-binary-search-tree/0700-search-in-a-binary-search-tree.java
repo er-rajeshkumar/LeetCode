@@ -16,25 +16,14 @@
 class Solution {
     static TreeNode search(TreeNode root, int val){
 
-        // Base case: node does not exist
-        if (root == null) {
-            return null;
-        }
-
-        // Target found
-        if (root.val == val) {
+        if (root == null || root.val == val) {
             return root;
         }
 
-        // Search left subtree
-        TreeNode res = search(root.left, val);
-
-        // If found in left subtree, return it
-        if (res != null) {
-            return res;
+        if (val < root.val) {
+            return search(root.left, val);
         }
 
-        // Otherwise search right subtree
         return search(root.right, val);
         
     }
