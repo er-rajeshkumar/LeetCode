@@ -152,6 +152,7 @@ Happy coding! 🎉
 | [0239-sliding-window-maximum](https://github.com/er-rajeshkumar/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/rajeshkumar-niet/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rajeshkumar-niet/LeetCode/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/er-rajeshkumar/LeetCode/tree/master/0322-coin-change) |
 | [0334-increasing-triplet-subsequence](https://github.com/er-rajeshkumar/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/er-rajeshkumar/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/er-rajeshkumar/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -353,6 +354,7 @@ Happy coding! 🎉
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajeshkumar-niet/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/er-rajeshkumar/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/er-rajeshkumar/LeetCode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/er-rajeshkumar/LeetCode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/er-rajeshkumar/LeetCode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/er-rajeshkumar/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/er-rajeshkumar/LeetCode/tree/master/0435-non-overlapping-intervals) |
@@ -589,6 +591,7 @@ Happy coding! 🎉
 | [0100-same-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/er-rajeshkumar/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0322-coin-change](https://github.com/er-rajeshkumar/LeetCode/tree/master/0322-coin-change) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/er-rajeshkumar/LeetCode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Tree
@@ -643,4 +646,12 @@ Happy coding! 🎉
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/er-rajeshkumar/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/er-rajeshkumar/LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/er-rajeshkumar/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
